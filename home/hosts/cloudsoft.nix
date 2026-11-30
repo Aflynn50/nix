@@ -13,5 +13,5 @@
     (lib.hiPrio corepack)
   ];
 
-  programs.git.settings.user.email = "alastairflynn@cloudsoftcorp.com";
+  programs.git.settings.user.email = "alastair.flynn@cloudsoftcorp.com";
 }
