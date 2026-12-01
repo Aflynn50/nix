@@ -14,4 +14,10 @@
   ];
 
   programs.git.settings.user.email = "alastair.flynn@cloudsoftcorp.com";
+
+  # pi: default model (merged into the common settings in home/pi/pi.nix).
+  programs.pi-coding-agent.settings = {
+    defaultProvider = "anthropic";
+    defaultModel = "claude-sonnet-5-5";
+  };
 }
